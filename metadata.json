@@ -1,0 +1,6 @@
+{
+  "name": "FundBiz",
+  "description": "Explore UK business finance with FundBiz, including cash flow loans, business loans without personal guarantees and business lines of credit.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
